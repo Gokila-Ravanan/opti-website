@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Optizent Instagram Web Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #fff;
+      padding: 10px 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-around;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      padding: 8px 10px;
+    }
+
+    nav a:hover {
+      color: #0073e6;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 10px;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: url('https://via.placeholder.com/120') no-repeat center center/cover;
+      margin-bottom: 15px;
+    }
+
+    .username {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .bio {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    .stats div {
+      font-size: 14px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      .stats {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#posts">Posts</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Profile Section -->
+  <header>
+    <div class="profile-pic"></div>
+    <div class="username">optizent_technology</div>
+    <div class="stats">
+      <div><strong>50</strong> posts</div>
+      <div><strong>3,000</strong> followers</div>
+      <div><strong>100</strong> following</div>
+    </div>
+    <div class="bio">
+      💼 Data & Digital Marketing Training <br>
+      📍 India | USA | Canada <br>
+      📧 info@optizent.com <br>
+      🔗 <a href="https://www.optizent.com" target="_blank">www.optizent.com</a>
+    </div>
+  </header>
+
+  <!-- Posts Section -->
+  <section id="posts">
+    <h2 style="margin-bottom: 20px;">Posts</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/300" alt="Post 1">
+      <img src="https://via.placeholder.com/300" alt="Post 2">
+      <img src="https://via.placeholder.com/300" alt="Post 3">
+      <img src="https://via.placeholder.com/300" alt="Post 4">
+      <img src="https://via.placeholder.com/300" alt="Post 5">
+      <img src="https://via.placeholder.com/300" alt="Post 6">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Optizent</h2>
+    <p>
+      Optizent provides top-tier training in Data Analytics, Digital Marketing, and Marketing Automation. Based in India, USA, and Canada, our mission is to make professionals future-ready in the world of digital business.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: info@optizent.com</p>
+    <p>Instagram: @optizent_technology</p>
+    <p>Website: <a href="https://www.optizent.com" target="_blank">www.optizent.com</a></p>
+  </section>
+
+  <footer>
+    © 2025 Optizent Technology. All rights reserved.
+  </footer>
+
+</body>
+</html>
